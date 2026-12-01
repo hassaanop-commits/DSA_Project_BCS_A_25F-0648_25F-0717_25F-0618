@@ -1,0 +1,14 @@
+L01 RACK Rack_Aisle_A1
+L02 RACK Rack_Aisle_A2
+L03 RACK Rack_Aisle_A3
+L04 RACK Rack_Aisle_A4
+L05 RACK Rack_Aisle_B1
+L06 RACK Rack_Aisle_B2
+L07 RACK Rack_Aisle_B3
+L08 RACK Rack_Aisle_B4
+L09 RACK Rack_Aisle_C1
+L10 RACK Rack_Aisle_C2
+L11 PACKING Packing_Station_1
+L12 PACKING Packing_Station_2
+L13 CHARGING Charging_Dock_1
+L14 CHARGING Charging_Dock_2

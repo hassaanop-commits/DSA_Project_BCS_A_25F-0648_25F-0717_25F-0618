@@ -8,7 +8,7 @@ No STL containers are used. Every list, queue, stack, tree and graph is written 
 ## How to run
 
 ```
-g++ -std=c++11 main.cpp -o warehouse
+g++ -std=c++11 DSA_PROJECT.cpp -o warehouse
 ./warehouse
 ```
 
